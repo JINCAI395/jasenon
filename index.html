@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jasenon · 个人主页与站点导航</title>
-<meta name="description" content="我是 Jasenon，在博客里写日常随笔、收藏灵感，也做互动实验、分享开源代码。从这里去读博客、探索 3D 星河圣诞树、收发云端邮件，或逛逛我的 GitHub。">
+<title>站点导航 · Jasenon</title>
+<meta name="description" content="我是 Jasenon，在博客里写日常随笔、收藏灵感，也做互动实验、分享开源代码。从这里去读博客、欣赏 2027 跨年烟花、探索 3D 星河圣诞树、收发云端邮件，或逛逛我的 GitHub。">
 <link rel="canonical" href="https://jasenon.top/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:url" content="https://jasenon.top/">
 <meta property="og:title" content="Jasenon · 把日子写成猫的枕边书">
-<meta property="og:description" content="日常随笔、星河圣诞树、云端邮箱和我的开源项目。">
+<meta property="og:description" content="日常随笔、跨年烟花、星河圣诞树、云端邮箱和我的开源项目。">
 <meta property="og:image" content="https://jasenon.top/share.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Jasenon 的黑猫枕着手记，在月光和花丛中入睡。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jasenon · 把日子写成猫的枕边书">
-<meta name="twitter:description" content="日常随笔、星河圣诞树、云端邮箱和我的开源项目。">
+<meta name="twitter:description" content="日常随笔、跨年烟花、星河圣诞树、云端邮箱和我的开源项目。">
 <meta name="twitter:image" content="https://jasenon.top/share.png">
 <meta name="twitter:image:alt" content="Jasenon 的黑猫枕着手记，在月光和花丛中入睡。">
 <script type="application/ld+json">
@@ -173,7 +173,7 @@
   .clock use{color:color-mix(in oklab,var(--secondary-container) 65%,var(--surface))}
   .clock time{font-size:14px;color:var(--on-surface-variant);white-space:nowrap}
   .clock strong{display:block;line-height:1.25;font:600 30px/1.3 system-ui;color:var(--on-surface);font-variant-numeric:tabular-nums}
-  .grid{display:grid;grid-template-columns:1.22fr 1fr;grid-template-rows:repeat(3,clamp(146px,16.8vh,152px));gap:18px}
+  .grid{display:grid;grid-template-columns:1.9fr 1fr 1fr;grid-template-rows:repeat(2,clamp(205px,24vh,235px));gap:18px}
   .card{
     display:flex;flex-direction:column;justify-content:space-between;position:relative;
     overflow:hidden;text-decoration:none;isolation:isolate;padding:26px 30px 28px;
@@ -190,7 +190,7 @@
   .copy h3{font-size:28px;line-height:1.25;letter-spacing:-.025em}
   .copy p{font-size:15px;margin-top:7px;opacity:.85}
   .blog{
-    grid-row:span 3;justify-content:flex-start;gap:24px;padding:32px 36px;
+    grid-row:span 2;justify-content:flex-start;gap:24px;padding:32px 36px;
     background:linear-gradient(115deg,color-mix(in oklab,var(--secondary-container) 78%,var(--surface)),color-mix(in oklab,var(--primary-container) 85%,var(--surface)));
     --rose:#bc6784;--stem:#763e60;--table:#b7647c;--ink:#35253d;
   }
@@ -333,13 +333,13 @@
   }
   @media (max-width:960px){
     .wrap{padding:0 24px}
-    .grid{grid-template-columns:1.05fr 1fr;gap:14px}
+    .grid{grid-template-columns:1.55fr 1fr 1fr;gap:12px}
     .card:not(.blog){padding:16px 22px 17px}
     .card:not(.blog) .copy h3{font-size:22px}
     .card:not(.blog) .copy p{font-size:13.5px}
     .clock svg{width:62px}
     .constellation{right:0}
-    .grid{grid-template-rows:repeat(3,134px)}
+    .grid{grid-template-rows:repeat(2,202px)}
   }
   @media (max-width:760px){
     header{padding:20px 0 8px}
@@ -350,7 +350,6 @@
     .clock{display:none}
     .grid{grid-template-columns:1fr 1fr;grid-template-rows:auto 198px 198px}
     .blog{grid-column:span 2;grid-row:auto;min-height:clamp(285px,60vw,460px);gap:12px}
-    .mail{grid-column:span 2}
     .card{border-radius:28px}
     .blog .copy h3{font-size:28px}
     .blog .copy p{font-size:14px}
@@ -361,7 +360,7 @@
     .wrap{padding:0 16px}
     .brand h1{font-size:20px}
     .brand-mark{width:40px;height:40px}
-    .grid{grid-template-columns:1fr;grid-template-rows:auto 154px 154px 154px;gap:12px}
+    .grid{grid-template-columns:1fr;grid-template-rows:auto repeat(4,154px);gap:12px}
     .blog{grid-column:auto;min-height:clamp(274px,75vw,370px)}
     .mail{grid-column:auto}
     .card:not(.blog){padding:18px 21px}
@@ -490,6 +489,34 @@
     ::view-transition-new(root){animation:reveal .48s cubic-bezier(.22,.75,.3,1) both;mix-blend-mode:normal}
     :root.switching body{transition:none}
   }
+  .fireworks{
+    color:#fff5e5;border-radius:22px 40px 22px 40px;
+    background:radial-gradient(ellipse at 57% 31%,#b24540,transparent 68%),linear-gradient(130deg,#762641,#481a35)
+  }
+  .fireworks .go{background:#ffffff20;border-color:#ffffff40}
+  .fireworks .burst{position:absolute;right:5%;width:52%;height:100%;top:0;overflow:visible}
+  .fireworks .card-top>svg{color:#ffe7a3}
+  .bloom{transform-origin:100px 74px;animation:shine 3.5s ease-in-out infinite alternate}
+  @keyframes shine{from{transform:scale(.87);opacity:.78}to{transform:scale(1.02);opacity:1}}
+  @media (min-width:561px){
+    .grid .card:not(.blog){padding:17px 18px 19px}
+    .grid .card:not(.blog) .copy h3{font-size:22px}
+    .grid .card:not(.blog) .copy p{font-size:13px}
+    .grid .card:not(.blog) .card-top>svg{width:29px;height:29px}
+    .grid .card:not(.blog) .go{width:34px;height:34px}
+    .grid .go svg{width:17px;height:17px}
+    .grid :is(.constellation,.post,.burst){height:57%;width:62%;top:3%;right:19%}
+    .grid .post{height:51%;top:6%}
+    .grid .github .pixels{width:52%;max-width:150px;right:24%;bottom:45%}
+    .grid .card.mail{border-radius:22px 36px 36px 22px}
+    .grid .card.tree{border-radius:38px 22px 38px 22px}
+  }
+  @media (min-width:761px) and (max-width:960px){
+    .grid .card:not(.blog){padding:15px}
+    .grid .blog{padding:22px 18px}
+    .grid .blog .copy h3{font-size:29px}
+  }
+  @media (max-width:560px){.fireworks{border-radius:18px 30px}}
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{transition:none!important;animation:none!important}
   }
@@ -678,7 +705,46 @@
             </svg>
             <span class="go"><svg aria-hidden="true"><use href="#out"/></svg></span>
           </div>
-          <div class="copy"><h3>博客</h3><p>日常随笔、灵感与收藏</p></div>
+          <div class="copy"><h3>孑深の站</h3><p>个人博客 · 随笔与收藏</p></div>
+        </a>
+
+        <a class="card fireworks" href="https://fireworks.jasenon.top/">
+          <svg class="burst" viewBox="0 0 200 165" fill="none" aria-hidden="true">
+            <defs>
+              <g id="rays" stroke-linecap="round">
+                <path d="M0-9Q1-31 0-58M0-65v-2" stroke="#ffe298" stroke-width="3"/>
+                <path d="M2-12Q5-29 12-46M14-53l1-2" stroke="#ffa971" stroke-width="2.6"/>
+                <path d="M-2-9L-7-30" stroke="#fff7d7" stroke-width="1.8"/>
+              </g>
+              <g id="salute">
+                <use href="#rays" transform="rotate(0)"/>
+                <use href="#rays" transform="rotate(30)"/>
+                <use href="#rays" transform="rotate(60)"/>
+                <use href="#rays" transform="rotate(90)"/>
+                <use href="#rays" transform="rotate(120)"/>
+                <use href="#rays" transform="rotate(150)"/>
+                <use href="#rays" transform="rotate(180)"/>
+                <use href="#rays" transform="rotate(210)"/>
+                <use href="#rays" transform="rotate(240)"/>
+                <use href="#rays" transform="rotate(270)"/>
+                <use href="#rays" transform="rotate(300)"/>
+                <use href="#rays" transform="rotate(330)"/>
+                <circle r="6" fill="#fff3bc"/>
+              </g>
+            </defs>
+            <path d="M76 165Q105 127 100 74M165 162Q158 142 174 106" stroke="#fdb886" stroke-width="2" stroke-dasharray="6 6"/>
+            <g class="bloom"><use href="#salute" transform="translate(100 74)"/></g>
+            <use href="#salute" transform="translate(174 106) scale(.4)"/>
+            <use href="#spark" fill="#ffdda6" transform="translate(31 55)"/>
+            <use href="#spark" fill="#fff1a2" transform="translate(50 133) scale(.6)"/>
+          </svg>
+          <div class="card-top">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <path d="M16 2v8m0 12v8M2 16h8m12 0h8M6 6l6 6m8 8 6 6M6 26l6-6m8-8 6-6"/><circle cx="16" cy="16" r="1.5"/>
+            </svg>
+            <span class="go"><svg aria-hidden="true"><use href="#out"/></svg></span>
+          </div>
+          <div class="copy"><h3>跨年烟花</h3><p>点亮 2027 的第一簇烟花</p></div>
         </a>
 
         <a class="card tree" href="https://tree.jasenon.top/">
